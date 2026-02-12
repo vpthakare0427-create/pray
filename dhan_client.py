@@ -1,0 +1,6 @@
+from dhanhq import dhanhq
+
+CLIENT_ID = "1106812224"
+ACCESS_TOKEN = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkaGFuIiwicGFydG5lcklkIjoiIiwiZXhwIjoxNzY5NzYwNzYxLCJpYXQiOjE3Njk2NzQzNjEsInRva2VuQ29uc3VtZXJUeXBlIjoiU0VMRiIsIndlYmhvb2tVcmwiOiIiLCJkaGFuQ2xpZW50SWQiOiIxMTA2ODEyMjI0In0.upWTgjM_1gwuOTDc-F46LzqgFq4zKh4LXuE3LJsHVv1Irge8_2lmKWqDUra9FsUdS1cGOIOalDRdf_F16AmyvQ"
+
+dhan = dhanhq(CLIENT_ID, ACCESS_TOKEN)

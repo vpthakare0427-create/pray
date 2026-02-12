@@ -1,0 +1,10 @@
+2026-02-12 15:01:42,854 - \u2705 BUY SBIN | Entry: 1191.3 | SL: 1188.7 | Target: 1201.7 | Qty: 3846
+2026-02-12 15:02:44,569 - Exception in dhanhq>>intraday_minute_data: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-12 15:02:51,547 - \u2705 BUY CANBK | Entry: 144.95 | SL: 144.75 | Target: 145.75 | Qty: 50000
+2026-02-12 15:02:52,683 - \u2705 BUY ADANIPOWER | Entry: 149.79 | SL: 149.31 | Target: 151.71 | Qty: 20833
+2026-02-12 15:03:56,182 - \u2705 BUY ICICIBANK | Entry: 1429.6 | SL: 1428.0 | Target: 1436.0 | Qty: 6250
+2026-02-12 15:05:03,511 - \u2705 BUY RELIANCE | Entry: 1453.3 | SL: 1448.5 | Target: 1472.5 | Qty: 2083
+2026-02-12 15:05:04,070 - \u2705 BUY HDFCBANK | Entry: 921.55 | SL: 920.6 | Target: 925.35 | Qty: 10526
+2026-02-12 15:06:13,991 - \u274c SL HIT RELIANCE | PnL: -10831.6 | Capital: 989168.4
+2026-02-12 15:06:14,531 - \u274c SL HIT HDFCBANK | PnL: -23157.2 | Capital: 966011.2
+2026-02-12 15:06:15,060 - \u274c SL HIT ICICIBANK | PnL: -11875.0 | Capital: 954136.2
